@@ -1,0 +1,15 @@
+{
+  "name": "manage-charging-ui",
+  "version": "1.0.0",
+  "description": "ui automation for manage charging",
+  "main": "index.js",
+  "scripts": {
+    "open:chromium": "npx playwright test --project=chromium --headed",
+    "run:debug": "npx playwright test --debug --project=chromium"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.36.2"
+  }
+}

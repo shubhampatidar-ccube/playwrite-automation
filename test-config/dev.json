@@ -1,0 +1,11 @@
+{
+        "powerShiftUrl" : "https://powershift-dev.bidgely.com/dashboard",
+        "powerShiftApiUrl":"https://berdevapi.bidgely.com/",
+        "deleteUserApiUrl":"https://dud-dev.bidgely.com/",
+        "clientId": "ameren-dashboard",
+        "clientSecret": "d@shbo@rd!",
+        "authenticationUsername":"admin",
+        "authenticationPassword":"admin",
+        "grant_type":"client_credentials",
+        "applicationJson":"application/json"
+    }
